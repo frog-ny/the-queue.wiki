@@ -2,11 +2,11 @@
 
 Our client is a fast-casual restaurant chain looking to optimize order fulfillment in their stores. To help manage lunch crowds they've asked us to implement an ordering kiosk with a companion app that workers use to manage orders.
 
-### How it works
+### How the experience works.
 
-* Customer places an order at a kiosk.
+* Customer arrives at the restaurant and places an order at a kiosk.
 * Order is sent to the fulfillment app.
-* Employee uses the app to indicate what order they are currently working on (assume the restaurant can only work on one order at a time.)
+* Employee uses the app to indicate that they are starting to work on an order (assume the restaurant can only work on one order at a time.)
 * Employee uses the app to indicate when an order is complete and given to the customer. This is where the order lifecycle ends.
 
 ---
