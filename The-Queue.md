@@ -31,4 +31,10 @@ Structure an application that reflects the lifecycle of order fulfillment from o
 * UI **isn't** a priority for this exercise. Eg. working out the screen flows, css etc. is not a focus here.
 * Storing and fetching data is not a priority. Assume all current order data is readily available in your application.
 * Networking is not a priority. Assume the orders from the customer kiosk are already integrated with the employee workstation.
+* Complete working code. This isn't about speed-implementation. Pseudo-code and companion notes to show your thought process and your technical approach to the problem are the ideal outputs. 
 
+## Format for the challenge
+
+**Take 30 minutes** think about your approach. You can ask the frog team any questions to help you clarify the need. If you're ready to get started you have the option to use the whiteboard or work at your laptop. 
+
+**30 minutes** we'll join you to discuss progress and continue to work with you. Continue to use the frog team to answer questions, act as a sounding board etc..
