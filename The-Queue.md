@@ -20,13 +20,13 @@ Structure an application that reflects the lifecycle of order fulfillment from o
 * Show a list of all completed orders.
 * Enable workers to record the start and completion of orders.
 
-Focus areas...
+**Focus areas...**
 
 * What the application state looks like?
 * How does state change through the lifecycle of the order?
 * What are the key functions of the app that reflect the lifecycle of order creation through fulfillment?
 
-Deprioritized areas...
+**Deprioritized areas...**
 
 * UI **isn't** a priority for this exercise. Eg. working out the screen flows, css etc. is not a focus here.
 * Storing and fetching data is not a priority. Assume all current order data is readily available in your application.
