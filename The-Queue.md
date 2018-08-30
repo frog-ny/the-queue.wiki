@@ -17,6 +17,7 @@ Structure an application that reflects the lifecycle of order fulfillment from o
 
 * Identify current order being worked on.
 * Show queue of orders in the backlog.
+* Show a list of all completed orders.
 * Enable workers to record the start and completion of orders.
 
 Focus areas...
